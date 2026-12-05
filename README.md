@@ -59,7 +59,12 @@ PythonBasics/
 - Simple calculator example
 
 ### 1.2 — Data Types
-- Python's built-in data types
+- **Integers** (`int`) — Whole numbers (e.g., `age = 35`)
+- **Floating-point numbers** (`float`) — Decimal numbers (e.g., `height = 5.10`)
+- **Strings** (`str`) — Text data (e.g., `name = "Shankar"`)
+- **Booleans** (`bool`) — `True` / `False` values
+- **Advanced Data Types** — Lists, Tuples, Sets, Dictionaries
+- Type conversion between data types
 
 ### 1.3 — Operators
 - Various operators in Python
