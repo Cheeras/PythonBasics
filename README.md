@@ -7,7 +7,10 @@ A collection of Python basics notebooks and scripts for learning Python programm
 ```
 PythonBasics/
 ├── 01-Basics/              # Basic Python concepts
-│   └── 1.0.basic.ipynb     # Jupyter notebook covering syntax & semantics
+│   ├── 1.0.basic.ipynb     # Syntax & semantics
+│   ├── 1.1-Variables.ipynb # Variables, naming, type checking & conversion
+│   ├── 1.2-Datatypes.ipynb # Data types
+│   └── 1.3-Operator.ipynb  # Operators
 ├── requirement.txt          # Python dependencies
 ├── README.md               # This file
 └── .gitignore              # Git ignore rules
@@ -41,9 +44,25 @@ PythonBasics/
 
 ## 📓 Topics Covered
 
-- **Syntax and Semantics** — Understanding Python's syntax rules, case sensitivity, indentation, and code structure
-- **Comments** — Single-line and multi-line comments in Python
-- **Common Syntax Errors** — How to identify and avoid them
+### 1.0 — Syntax & Semantics
+- Python's syntax rules, case sensitivity, indentation, and code structure
+- Single-line and multi-line comments
+- Common syntax errors and how to avoid them
+
+### 1.1 — Variables
+- Declaring and assigning variables
+- Naming conventions and valid/invalid names
+- Variable types and type checking (`type()`)
+- Type conversion (`int()`, `str()`, `float()`)
+- Dynamic typing in Python
+- Taking user input with `input()`
+- Simple calculator example
+
+### 1.2 — Data Types
+- Python's built-in data types
+
+### 1.3 — Operators
+- Various operators in Python
 
 ## 🛠️ Tools Used
 
