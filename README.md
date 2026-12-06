@@ -11,6 +11,9 @@ PythonBasics/
 │   ├── 1.1-Variables.ipynb # Variables, naming, type checking & conversion
 │   ├── 1.2-Datatypes.ipynb # Data types
 │   └── 1.3-Operator.ipynb  # Operators
+├── 02-Control Flow/        # Control flow concepts
+│   ├── conditionalstatements.ipynb  # if, elif, else statements
+│   └── Loops.ipynb         # for loops, while loops, loop control
 ├── requirement.txt          # Python dependencies
 ├── README.md               # This file
 └── .gitignore              # Git ignore rules
@@ -72,6 +75,23 @@ PythonBasics/
 - **Comparison Operators** — Equal to (`==`), Not Equal to (`!=`), Greater than (`>`), Less than (`<`), Greater than or equal to (`>=`), Less than or equal to (`<=`)
 - **Logical Operators** — `and`, `or`, `not`
 - **Practical Examples** — Simple calculator program using user input
+
+## 02-Control Flow
+
+### Conditional Statements (if, elif, else)
+- `if` statement — Executing code based on a condition
+- `else` statement — Handling the false case
+- `elif` statement — Multiple condition checks
+- Nested conditional statements
+- Practical examples and common errors
+
+### Loops
+- **`for` loop** — Iterating over a range, string, and list
+- **`while` loop** — Condition-based looping
+- **Loop control statements** — `break`, `continue`, `pass`
+- **Nested loops**
+- **Practical Examples and Common Errors**
+- **Assignments** — 5 sum-based for loop exercises (sum of N numbers, sum of evens, sum of odds, sum of digits, sum of list elements)
 
 ## 🛠️ Tools Used
 
