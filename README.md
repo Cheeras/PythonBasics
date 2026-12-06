@@ -65,9 +65,13 @@ PythonBasics/
 - **Booleans** (`bool`) — `True` / `False` values
 - **Advanced Data Types** — Lists, Tuples, Sets, Dictionaries
 - Type conversion between data types
+- **Common Errors** — TypeError when mixing types (e.g., `"Hello" + 5`) and how to fix with `str()`
 
 ### 1.3 — Operators
-- Various operators in Python
+- **Arithmetic Operators** — Addition (`+`), Subtraction (`-`), Multiplication (`*`), Division (`/`), Floor Division (`//`), Modulus (`%`), Exponentiation (`**`)
+- **Comparison Operators** — Equal to (`==`), Not Equal to (`!=`), Greater than (`>`), Less than (`<`), Greater than or equal to (`>=`), Less than or equal to (`<=`)
+- **Logical Operators** — `and`, `or`, `not`
+- **Practical Examples** — Simple calculator program using user input
 
 ## 🛠️ Tools Used
 
