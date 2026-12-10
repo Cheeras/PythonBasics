@@ -93,6 +93,20 @@ PythonBasics/
 - **Practical Examples and Common Errors**
 - **Assignments** — 5 sum-based for loop exercises (sum of N numbers, sum of evens, sum of odds, sum of digits, sum of list elements)
 
+## 03-Data Structures
+
+### 3.1 — Lists
+- **Creating Lists** — Empty lists, lists with elements, and mixed-type lists
+- **Accessing Elements** — Positive indexing (`fruits[0]`) and negative indexing (`fruits[-1]`)
+- **Slicing Lists** — Extracting sublists with `fruits[1:]`, `fruits[1:3]`
+- **Modifying Lists** — `append()`, `insert()`, `remove()`, `pop()`
+- **List Methods** — `index()`, `count()`, `sort()`
+- **Case Sensitivity in Sorting** — Understanding ASCII/Unicode ordering and case-insensitive sorting with `key=str.lower`
+
+### 3.2 — Tuples *(coming soon)*
+### 3.3 — Sets *(coming soon)*
+### 3.4 — Dictionaries *(coming soon)*
+
 ## 🛠️ Tools Used
 
 - **VS Code** with Python extension and Jupyter Notebook support
