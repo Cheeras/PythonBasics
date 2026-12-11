@@ -13,7 +13,13 @@ PythonBasics/
 │   └── 1.3-Operator.ipynb  # Operators
 ├── 02-Control Flow/        # Control flow concepts
 │   ├── conditionalstatements.ipynb  # if, elif, else statements
-│   └── Loops.ipynb         # for loops, while loops, loop control
+│   ├── Loops.ipynb         # for loops, while loops, loop control
+│   └── Assignements.ipynb  # Practice assignments on control flow
+├── 03-Data Structures/     # Python data structures
+│   ├── 3.1-Lists.ipynb     # Lists — creation, indexing, slicing, methods & list comprehension
+│   ├── 3.2-Tuples.ipynb    # Tuples *(coming soon)*
+│   ├── 3.3-Sets.ipynb      # Sets — creation, operations, methods & practical examples
+│   └── 3.4-Dictionaries.ipynb  # Dictionaries *(coming soon)*
 ├── requirement.txt          # Python dependencies
 ├── README.md               # This file
 └── .gitignore              # Git ignore rules
@@ -91,7 +97,7 @@ PythonBasics/
 - **Loop control statements** — `break`, `continue`, `pass`
 - **Nested loops**
 - **Practical Examples and Common Errors**
-- **Assignments** — 5 sum-based for loop exercises (sum of N numbers, sum of evens, sum of odds, sum of digits, sum of list elements)
+- **Assignments** — Practice exercises covering both conditional statements and loops (even/odd check, ATM withdrawal simulation, login system, sum-based for loop exercises)
 
 ## 03-Data Structures
 
@@ -102,9 +108,19 @@ PythonBasics/
 - **Modifying Lists** — `append()`, `insert()`, `remove()`, `pop()`
 - **List Methods** — `index()`, `count()`, `sort()`
 - **Case Sensitivity in Sorting** — Understanding ASCII/Unicode ordering and case-insensitive sorting with `key=str.lower`
+- **List Comprehension** — Concise syntax for creating lists with `[expr for item in iterable]`, including conditional filtering and function calls
 
 ### 3.2 — Tuples *(coming soon)*
-### 3.3 — Sets *(coming soon)*
+
+### 3.3 — Sets
+- **Creating Sets** — Using curly braces `{}` and the `set()` constructor
+- **Set Characteristics** — Unordered, mutable, no duplicate elements
+- **Adding & Removing Elements** — `add()`, `remove()`, `discard()`, `pop()`, `clear()`
+- **Membership Testing** — Using `in` operator for fast lookups
+- **Mathematical Set Operations** — `union()`, `intersection()`, `difference()`, `symmetric_difference()`
+- **Set Methods** — `issubset()`, `issuperset()`, `intersection_update()`
+- **Practical Examples** — Removing duplicates from a list, counting unique words in text
+
 ### 3.4 — Dictionaries *(coming soon)*
 
 ## 🛠️ Tools Used
