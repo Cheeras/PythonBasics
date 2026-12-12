@@ -17,6 +17,7 @@ PythonBasics/
 │   └── Assignements.ipynb  # Practice assignments on control flow
 ├── 03-Data Structures/     # Python data structures
 │   ├── 3.1-Lists.ipynb     # Lists — creation, indexing, slicing, methods & list comprehension
+│   ├── 3.1.1-ListExamples.ipynb  # Real-world list examples — to-do list, grades, inventory & feedback
 │   ├── 3.2-Tuples.ipynb    # Tuples — creation, access, operations, immutability, methods, packing/unpacking & nested tuples
 │   ├── 3.3-Sets.ipynb      # Sets — creation, operations, methods & practical examples
 │   └── 3.4-Dictionaries.ipynb  # Dictionaries — creation, access, modification, methods, iteration, nested dicts & comprehensions
@@ -109,6 +110,12 @@ PythonBasics/
 - **List Methods** — `index()`, `count()`, `sort()`
 - **Case Sensitivity in Sorting** — Understanding ASCII/Unicode ordering and case-insensitive sorting with `key=str.lower`
 - **List Comprehension** — Concise syntax for creating lists with `[expr for item in iterable]`, including conditional filtering and function calls
+
+### 3.1.1 — Real-World List Examples
+- **To-Do List Manager** — Creating, adding, removing tasks, and checking membership with `in`
+- **Student Grades** — Storing grades, calculating average with `sum()/len()`, finding min/max
+- **Inventory Management** — Tracking stock items, adding/removing items, stock availability checks
+- **User Feedback Analysis** — Collecting feedback, counting positive responses with a generator expression and `sum()`
 
 ### 3.2 — Tuples
 - **Creating Tuples** — Using parentheses `()`, the `tuple()` constructor, and packing without parentheses
