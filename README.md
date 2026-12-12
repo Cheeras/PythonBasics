@@ -17,7 +17,7 @@ PythonBasics/
 │   └── Assignements.ipynb  # Practice assignments on control flow
 ├── 03-Data Structures/     # Python data structures
 │   ├── 3.1-Lists.ipynb     # Lists — creation, indexing, slicing, methods & list comprehension
-│   ├── 3.2-Tuples.ipynb    # Tuples *(coming soon)*
+│   ├── 3.2-Tuples.ipynb    # Tuples — creation, access, operations, immutability, methods, packing/unpacking & nested tuples
 │   ├── 3.3-Sets.ipynb      # Sets — creation, operations, methods & practical examples
 │   └── 3.4-Dictionaries.ipynb  # Dictionaries — creation, access, modification, methods, iteration, nested dicts & comprehensions
 ├── requirement.txt          # Python dependencies
@@ -110,7 +110,14 @@ PythonBasics/
 - **Case Sensitivity in Sorting** — Understanding ASCII/Unicode ordering and case-insensitive sorting with `key=str.lower`
 - **List Comprehension** — Concise syntax for creating lists with `[expr for item in iterable]`, including conditional filtering and function calls
 
-### 3.2 — Tuples *(coming soon)*
+### 3.2 — Tuples
+- **Creating Tuples** — Using parentheses `()`, the `tuple()` constructor, and packing without parentheses
+- **Accessing Elements** — Positive and negative indexing, slicing (`[start:stop:step]`)
+- **Tuple Operations** — Concatenation (`+`) and repetition (`*`)
+- **Immutable Nature** — Tuples cannot be modified after creation (demonstrated with a `TypeError`)
+- **Tuple Methods** — `count()` and `index()`
+- **Packing and Unpacking** — Packing values into a tuple, unpacking into variables, and using `*` for extended unpacking
+- **Nested Tuples** — Creating and accessing tuples inside tuples, iterating over nested tuples
 
 ### 3.3 — Sets
 - **Creating Sets** — Using curly braces `{}` and the `set()` constructor
