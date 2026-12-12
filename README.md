@@ -19,7 +19,7 @@ PythonBasics/
 │   ├── 3.1-Lists.ipynb     # Lists — creation, indexing, slicing, methods & list comprehension
 │   ├── 3.2-Tuples.ipynb    # Tuples *(coming soon)*
 │   ├── 3.3-Sets.ipynb      # Sets — creation, operations, methods & practical examples
-│   └── 3.4-Dictionaries.ipynb  # Dictionaries *(coming soon)*
+│   └── 3.4-Dictionaries.ipynb  # Dictionaries — creation, access, modification, methods, iteration, nested dicts & comprehensions
 ├── requirement.txt          # Python dependencies
 ├── README.md               # This file
 └── .gitignore              # Git ignore rules
@@ -121,7 +121,16 @@ PythonBasics/
 - **Set Methods** — `issubset()`, `issuperset()`, `intersection_update()`
 - **Practical Examples** — Removing duplicates from a list, counting unique words in text
 
-### 3.4 — Dictionaries *(coming soon)*
+### 3.4 — Dictionaries
+- **Creating Dictionaries** — Using curly braces `{}` and the `dict()` constructor
+- **Accessing Elements** — Using square brackets `student['name']` and the `get()` method with default values
+- **Modifying Dictionaries** — Adding, updating, and deleting key-value pairs (`del`)
+- **Dictionary Methods** — `keys()`, `values()`, `items()`, `copy()`
+- **Shallow vs Deep Copy** — Understanding reference vs independent copies with `=` and `.copy()`
+- **Iterating Over Dictionaries** — Looping through keys, values, and key-value pairs with `.items()`
+- **Nested Dictionaries** — Creating and accessing dictionaries inside dictionaries
+- **Dictionary Comprehension** — Concise syntax `{x: x**2 for x in range(5)}` with conditional filtering
+- **Practical Examples** — Frequency counting with dictionaries, merging two dictionaries using `**` unpacking
 
 ## 🛠️ Tools Used
 
