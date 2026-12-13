@@ -20,7 +20,8 @@ PythonBasics/
 │   ├── 3.1.1-ListExamples.ipynb  # Real-world list examples — to-do list, grades, inventory & feedback
 │   ├── 3.2-Tuples.ipynb    # Tuples — creation, access, operations, immutability, methods, packing/unpacking & nested tuples
 │   ├── 3.3-Sets.ipynb      # Sets — creation, operations, methods & practical examples
-│   └── 3.4-Dictionaries.ipynb  # Dictionaries — creation, access, modification, methods, iteration, nested dicts & comprehensions
+│   ├── 3.4-Dictionaries.ipynb  # Dictionaries — creation, access, modification, methods, iteration, nested dicts & comprehensions
+│   └── 4.1.Assignment.ipynb    # Assignment covering lists vs tuples, unique elements with sets, dicts vs lists, list comprehension & set operations
 ├── requirement.txt          # Python dependencies
 ├── README.md               # This file
 └── .gitignore              # Git ignore rules
