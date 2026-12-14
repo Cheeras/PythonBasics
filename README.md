@@ -21,7 +21,8 @@ PythonBasics/
 │   ├── 3.2-Tuples.ipynb    # Tuples — creation, access, operations, immutability, methods, packing/unpacking & nested tuples
 │   ├── 3.3-Sets.ipynb      # Sets — creation, operations, methods & practical examples
 │   ├── 3.4-Dictionaries.ipynb  # Dictionaries — creation, access, modification, methods, iteration, nested dicts & comprehensions
-│   └── 4.1.Assignment.ipynb    # Assignment covering lists vs tuples, unique elements with sets, dicts vs lists, list comprehension & set operations
+│   ├── 4.1.Assignment.ipynb    # Assignment covering lists vs tuples, unique elements with sets, dicts vs lists, list comprehension & set operations
+│   └── 5.1-RecapList.ipynb     # Recap of list operations — indexing, slicing, negative indexing & len()
 ├── requirement.txt          # Python dependencies
 ├── README.md               # This file
 └── .gitignore              # Git ignore rules
