@@ -149,6 +149,18 @@ PythonBasics/
 - **Dictionary Comprehension** — Concise syntax `{x: x**2 for x in range(5)}` with conditional filtering
 - **Practical Examples** — Frequency counting with dictionaries, merging two dictionaries using `**` unpacking
 
+### 5.1 — Recap List
+- **List Recap** — Review of list creation, indexing, slicing, negative indexing, and `len()` function
+- **Practical Examples** — Revisiting core list operations with hands-on exercises
+
+### 6.1 — Recap Set
+- **Creating Sets** — Using curly braces `{}` vs `set()` constructor (empty set caveat)
+- **Set Characteristics** — Unordered, mutable, no duplicates
+- **Adding & Removing Elements** — `add()`, `update()`, `pop()`
+- **Mathematical Set Operations** — Union (`|`), Intersection (`&`), Difference (`-`), Symmetric Difference (`^`)
+- **Converting List to Set** — Removing duplicates with `set()`
+- **Set Comprehension** — Concise syntax `{word[0] for word in words}`
+
 ## 🛠️ Tools Used
 
 - **VS Code** with Python extension and Jupyter Notebook support
