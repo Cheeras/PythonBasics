@@ -23,7 +23,8 @@ PythonBasics/
 │   ├── 3.4-Dictionaries.ipynb  # Dictionaries — creation, access, modification, methods, iteration, nested dicts & comprehensions
 │   ├── 4.1.Assignment.ipynb    # Assignment covering lists vs tuples, unique elements with sets, dicts vs lists, list comprehension & set operations
 │   ├── 5.1-RecapList.ipynb     # Recap of list operations — indexing, slicing, negative indexing & len()
-│   └── 6.1-RecapSet.ipynb      # Recap of set operations — creation, methods, membership testing & set operations
+│   ├── 6.1-RecapSet.ipynb      # Recap of set operations — creation, methods, membership testing & set operations
+│   └── 6.2-RecapSet-Assignment.ipynb  # Beginner-level set practice questions — duplicates, common items, vowels, attendance & inventory
 ├── requirement.txt          # Python dependencies
 ├── README.md               # This file
 └── .gitignore              # Git ignore rules
@@ -160,6 +161,14 @@ PythonBasics/
 - **Mathematical Set Operations** — Union (`|`), Intersection (`&`), Difference (`-`), Symmetric Difference (`^`)
 - **Converting List to Set** — Removing duplicates with `set()`
 - **Set Comprehension** — Concise syntax `{word[0] for word in words}`
+
+### 6.2 — Recap Set Assignment
+Beginner-level practice questions (questions only, no solutions):
+- **Remove Duplicates** — Using a set to deduplicate a list
+- **Common Friends** — Intersection, difference & union of two friend sets
+- **Vowel Finder** — Set comprehension from a sentence plus membership testing
+- **Student Attendance** — Disjoint check, adding/removing names, counting elements
+- **Product Inventory Check** — Difference, intersection & membership test on shop vs. wanted items
 
 ## 🛠️ Tools Used
 
