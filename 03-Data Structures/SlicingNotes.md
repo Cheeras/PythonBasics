@@ -10,11 +10,11 @@
 6. [Negative Step (Reversing)](#negative-step-reversing)
 7. [Omitting Values](#omitting-values)
 8. [Slicing Different Data Types](#slicing-different-data-types)
-    - [Lists](#lists)
-    - [Tuples](#tuples)
-    - [Strings](#strings)
-9. [Common Use Cases & Patterns](#common-use-cases--patterns)
-10. [Edge Cases & Pitfalls](#edge-cases--pitfalls)
+   - [Lists](#lists)
+   - [Tuples](#tuples)
+   - [Strings](#strings)
+9. [Common Use Cases &amp; Patterns](#common-use-cases--patterns)
+10. [Edge Cases &amp; Pitfalls](#edge-cases--pitfalls)
 11. [Practice Exercises](#practice-exercises)
 
 ---
@@ -87,12 +87,12 @@ nums[::3]      # → [0, 3, 6, 9]        every 3rd element
 
 ## `:` vs `::` — Key Differences
 
-| Aspect | `:` (one colon) | `::` (two colons) |
-|--------|----------------|-------------------|
-| **Components** | `[start:stop]` | `[start:stop:step]` |
-| **Controls** | Start and stop indices only | Start, stop, **and** step |
-| **Default step** | Always `1` | Explicitly set (or `1` if omitted) |
-| **Use case** | Basic range selection | Skipping, reversing, advanced patterns |
+| Aspect                 | `:` (one colon)           | `::` (two colons)                    |
+| ---------------------- | --------------------------- | -------------------------------------- |
+| **Components**   | `[start:stop]`            | `[start:stop:step]`                  |
+| **Controls**     | Start and stop indices only | Start, stop, **and** step        |
+| **Default step** | Always `1`                | Explicitly set (or `1` if omitted)   |
+| **Use case**     | Basic range selection       | Skipping, reversing, advanced patterns |
 
 ### Visual Comparison
 
@@ -115,8 +115,8 @@ data[::-1]     # → ['h', 'g', 'f', 'e', 'd', 'c', 'b', 'a'] (reverse)
 Python allows **negative indices**, which count from the end of the sequence.
 
 | Index | -10 | -9 | -8 | -7 | -6 | -5 | -4 | -3 | -2 | -1 |
-|-------|-----|----|----|----|----|----|----|----|----|----|
-| Value |  0  | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  |
+| ----- | --- | -- | -- | -- | -- | -- | -- | -- | -- | -- |
+| Value | 0   | 1  | 2  | 3  | 4  | 5  | 6  | 7  | 8  | 9  |
 
 ### Examples
 
@@ -140,9 +140,82 @@ When `step` is **negative**, slicing moves **backward** through the sequence.
 - If omitted, `start` defaults to `-1` (the last element).
 - If omitted, `stop` defaults to the beginning (`-len-1` conceptually).
 
-### Examples
+### Deep Dive: How `[::-1]` Works
+
+The expression `nums[::-1]` is the most common way to reverse a sequence. Let's trace exactly what happens:
+
+```
+nums[ start : stop  : step ]
+```
+
+| Component | What you write | What Python uses when step is **negative** |
+|-----------|---------------|-------------------------------------------|
+| `start` | omitted | defaults to `-1` (the last element) |
+| `stop` | omitted | defaults to `-len(nums)-1` (before the first element) |
+| `step` | `-1` | move **backward** one index at a time |
+
+#### Step-by-step walkthrough
 
 ```python
+nums = [10, 20, 30, 40, 50]
+```
+
+With `step = -1`, slicing proceeds **backward**:
+
+| Step | Current index | Value accessed | Next index |
+|------|--------------|----------------|------------|
+| 1 | `-1` (default start) | `50` | `-1 - 1 = -2` |
+| 2 | `-2` | `40` | `-2 - 1 = -3` |
+| 3 | `-3` | `30` | `-3 - 1 = -4` |
+| 4 | `-4` | `20` | `-4 - 1 = -5` |
+| 5 | `-5` | `10` | `-5 - 1 = -6` |
+| 6 | `-6` | — stop — `-6` is before `-5` (the first element), so slicing ends |
+
+**Result**: `[50, 40, 30, 20, 10]`
+
+#### Visualizing the movement
+
+```mermaid
+graph LR
+    subgraph nums
+        direction LR
+        I0["0: 10"] --> I1["1: 20"]
+        I1 --> I2["2: 30"]
+        I2 --> I3["3: 40"]
+        I3 --> I4["4: 50"]
+    end
+    subgraph "nums[::-1]"
+        direction LR
+        R4["4: 50"] --> R3["3: 40"]
+        R3 --> R2["2: 30"]
+        R2 --> R1["1: 20"]
+        R1 --> R0["0: 10"]
+    end
+```
+
+A **positive step** walks left→right (forward). A **negative step** walks right→left (backward).
+
+#### Key rules for negative step
+
+| Rule | Explanation |
+|------|-------------|
+| **Default `start`** | Becomes `-1` (the last element) |
+| **Default `stop`** | Becomes `-len-1` (before the first element) |
+| **Direction** | Moves from higher indices toward lower indices |
+| **Stop is exclusive** | Stops *before* reaching the `stop` index |
+
+```python
+nums[::-1]      # → [50, 40, 30, 20, 10]    full reverse
+nums[::-2]      # → [50, 30, 10]            reverse, every 2nd
+nums[3::-1]     # → [40, 30, 20, 10]        reverse from index 3 to beginning
+nums[3:0:-1]    # → [40, 30, 20]            reverse from 3 down to (not incl) 0
+```
+
+### More Examples
+
+```python
+nums = [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+
 nums[::-1]      # → [9, 8, 7, 6, 5, 4, 3, 2, 1, 0]   full reverse
 nums[::-2]      # → [9, 7, 5, 3, 1]                   reverse, every 2nd
 nums[7:2:-1]    # → [7, 6, 5, 4, 3]                   from 7 down to (not incl) 2
@@ -162,22 +235,24 @@ When `step` is negative, `start` **must** be greater than `stop`, or the result 
 
 ## Omitting Values
 
-| Expression | Meaning | Default for `start` | Default for `stop` | Default for `step` |
-|-----------|---------|---------------------|--------------------|--------------------|
-| `seq[:]` | Full copy | `0` | `len(seq)` | `1` |
-| `seq[::]` | Full copy | `0` | `len(seq)` | `1` |
-| `seq[:stop]` | From beginning | `0` | — | `1` |
-| `seq[start:]` | To the end | — | `len(seq)` | `1` |
-| `seq[::step]` | Every step-th | `0` | `len(seq)` | — |
-| `seq[::-1]` | Reverse | `-1` | `-len-1` | `-1` |
+| Expression      | Meaning        | Default for `start` | Default for `stop` | Default for `step` |
+| --------------- | -------------- | --------------------- | -------------------- | -------------------- |
+| `seq[:]`      | Full copy      | `0`                 | `len(seq)`         | `1`                |
+| `seq[::]`     | Full copy      | `0`                 | `len(seq)`         | `1`                |
+| `seq[:stop]`  | From beginning | `0`                 | —                   | `1`                |
+| `seq[start:]` | To the end     | —                    | `len(seq)`         | `1`                |
+| `seq[::step]` | Every step-th  | `0`                 | `len(seq)`         | —                   |
+| `seq[::-1]`   | Reverse        | `-1`                | `-len-1`           | `-1`               |
 
 ### Key Insight
 
 When `step` is **positive**:
+
 - Omitted `start` → `0`
 - Omitted `stop` → `len(seq)`
 
 When `step` is **negative**:
+
 - Omitted `start` → `-1` (last element)
 - Omitted `stop` → `-len(seq)-1` (before the first element)
 
