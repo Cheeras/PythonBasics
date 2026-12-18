@@ -24,7 +24,9 @@ PythonBasics/
 │   ├── 4.1.Assignment.ipynb    # Assignment covering lists vs tuples, unique elements with sets, dicts vs lists, list comprehension & set operations
 │   ├── 5.1-RecapList.ipynb     # Recap of list operations — indexing, slicing, negative indexing & len()
 │   ├── 6.1-RecapSet.ipynb      # Recap of set operations — creation, methods, membership testing & set operations
-│   └── 6.2-RecapSet-Assignment.ipynb  # Beginner-level set practice questions — duplicates, common items, vowels, attendance & inventory
+│   ├── 6.2-RecapSet-Assignment.ipynb  # Beginner-level set practice questions — duplicates, common items, vowels, attendance & inventory
+│   ├── 6.3-RecapTuples.ipynb     # Recap of tuple operations — creation, indexing, slicing, methods, immutability & type conversion
+│   └── SlicingNotes.md           # Detailed reference notes on Python slicing — [start:stop:step], negative indexing, patterns & edge cases
 ├── requirement.txt          # Python dependencies
 ├── README.md               # This file
 └── .gitignore              # Git ignore rules
@@ -169,6 +171,24 @@ Beginner-level practice questions (questions only, no solutions):
 - **Vowel Finder** — Set comprehension from a sentence plus membership testing
 - **Student Attendance** — Disjoint check, adding/removing names, counting elements
 - **Product Inventory Check** — Difference, intersection & membership test on shop vs. wanted items
+
+### 6.3 — Recap Tuples
+- **Creating Tuples** — Using parentheses `()`, `tuple()` constructor, and packing without parentheses
+- **Accessing Elements** — Positive and negative indexing
+- **Slicing Tuples** — Using `[start:stop:step]` syntax
+- **Tuple Methods** — `count()` and `index()`
+- **Immutability** — Confirming that tuples cannot be modified after creation (TypeError demonstration)
+- **Type Conversion** — Converting between lists and tuples using `list()` and `tuple()`
+
+### Slicing Notes (`SlicingNotes.md`)
+A comprehensive Markdown reference covering all aspects of Python slicing:
+- **Basic Syntax** — `[start:stop]` and **Extended Syntax** — `[start:stop:step]`
+- **`:` vs `::`** — What each controls and when to use them
+- **Negative Indexing & Negative Step** — Counting from the end and reversing sequences
+- **Slicing Different Types** — Lists, tuples, and strings
+- **Common Patterns** — Reversing, every-nth element, palindrome check, shallow copy
+- **Edge Cases** — Empty slices, out-of-range indices, step of zero, slice assignment
+- **Practice Exercises** — 10 hands-on questions with answers
 
 ## 🛠️ Tools Used
 
