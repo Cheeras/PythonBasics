@@ -1,222 +1,327 @@
 # PythonBasics
 
-A collection of Python basics notebooks and scripts for learning Python programming fundamentals.
+A comprehensive collection of Python basics Jupyter Notebooks and reference notes for learning Python programming fundamentals from scratch. Covers syntax, variables, data types, operators, control flow, data structures, functions, and more.
+
+---
 
 ## 📂 Project Structure
 
 ```
 PythonBasics/
-├── 00-Notes/               # Reference notes
-│   └── SlicingNotes.md     # Detailed reference notes on Python slicing — [start:stop:step], negative indexing, patterns & edge cases
-├── 01-Basics/              # Basic Python concepts
-│   ├── 1.0.basic.ipynb     # Syntax & semantics
-│   ├── 1.1-Variables.ipynb # Variables, naming, type checking & conversion
-│   ├── 1.2-Datatypes.ipynb # Data types
-│   └── 1.3-Operator.ipynb  # Operators
-├── 02-Control Flow/        # Control flow concepts
-│   ├── conditionalstatements.ipynb  # if, elif, else statements
-│   ├── Loops.ipynb         # for loops, while loops, loop control
-│   └── Assignements.ipynb  # Practice assignments on control flow
-├── 03-Data Structures/     # Python data structures
-│   ├── 3.1-Lists.ipynb     # Lists — creation, indexing, slicing, methods & list comprehension
-│   ├── 3.1.1-ListExamples.ipynb  # Real-world list examples — to-do list, grades, inventory & feedback
-│   ├── 3.2-Tuples.ipynb    # Tuples — creation, access, operations, immutability, methods, packing/unpacking & nested tuples
-│   ├── 3.3-Sets.ipynb      # Sets — creation, operations, methods & practical examples
-│   ├── 3.4-Dictionaries.ipynb  # Dictionaries — creation, access, modification, methods, iteration, nested dicts & comprehensions
-│   └── 4.1-functions.ipynb # Functions in Python — definition, parameters, return values & scope
-├── 04-Recap-Assignments/   # Recap & practice assignments
-│   ├── 4.1.Assignment.ipynb    # Assignment covering lists vs tuples, unique elements with sets, dicts vs lists, list comprehension & set operations
-│   ├── 5.1-RecapList.ipynb     # Recap of list operations — indexing, slicing, negative indexing & len()
-│   ├── 6.1-RecapSet.ipynb      # Recap of set operations — creation, methods, membership testing & set operations
-│   ├── 6.2-RecapSet-Assignment.ipynb  # Beginner-level set practice questions — duplicates, common items, vowels, attendance & inventory
-│   └── 6.3-RecapTuples.ipynb     # Recap of tuple operations — creation, indexing, slicing, methods, immutability & type conversion
-├── requirement.txt          # Python dependencies
-├── README.md               # This file
-└── .gitignore              # Git ignore rules
+├── 00-Notes/                          # 📘 Reference & study notes
+│   ├── SlicingNotes.md                # Comprehensive slicing guide: [start:stop:step], negative indexing, patterns & edge cases
+│   └── functionsNotes.md              # Functions deep-dive: definition, parameters, *args/**kwargs, return values
+│
+├── 01-Basics/                         # 🟢 Basic Python concepts
+│   ├── 1.0.basic.ipynb                # Syntax & semantics — case sensitivity, indentation, comments, common errors
+│   ├── 1.1-Variables.ipynb            # Variables — declaration, naming conventions, type checking, type conversion, dynamic typing, input()
+│   ├── 1.2-Datatypes.ipynb            # Data types — int, float, str, bool; advanced types (list, tuple, set, dict); type conversion & errors
+│   └── 1.3-Operator.ipynb             # Operators — arithmetic, comparison, logical; simple calculator example
+│
+├── 02-Control Flow/                   # 🔀 Decision making & iteration
+│   ├── conditionalstatements.ipynb    # if, elif, else — voting eligibility, grading system, nested conditions, best practices
+│   ├── Loops.ipynb                    # for loops (range, string, list), while loops, break/continue/pass, nested loops
+│   └── Assignements.ipynb             # Practice: even/odd checker, factorial, multiplication table, ATM simulation, login system
+│
+├── 03-Data Structures/                # 📦 Core Python data structures
+│   ├── 3.1-Lists.ipynb                # Lists — creation, indexing, slicing, methods (append/insert/remove/pop/sort), list comprehension
+│   ├── 3.1.1-ListExamples.ipynb       # Real-world examples — to-do list manager, student grades, inventory, feedback analysis
+│   ├── 3.2-Tuples.ipynb               # Tuples — creation, indexing, slicing, immutability, methods, packing/unpacking, nested tuples
+│   ├── 3.3-Sets.ipynb                 # Sets — creation, add/remove, membership testing, union/intersection/difference, practical examples
+│   ├── 3.4-Dictionaries.ipynb         # Dictionaries — CRUD, keys/values/items, iteration, nested dicts, dict comprehension, merging
+│   └── 4.1-functions.ipynb            # Functions — def, parameters (positional/keyword/default/*args/**kwargs), return values, scope
+│
+├── 04-Recap-Assignments/              # 📝 Recap & practice exercises
+│   ├── 4.1.Assignment.ipynb           # Data structures recap: lists vs tuples, set uniqueness, dicts vs lists, list comprehension, set ops
+│   ├── 5.1-RecapList.ipynb            # List recap: creation, indexing (positive & negative), slicing, len()
+│   ├── 6.1-RecapSet.ipynb             # Set recap: creation ({} vs set()), methods, set comprehension, converting lists to sets
+│   ├── 6.2-RecapSet-Assignment.ipynb  # Set practice (questions only): duplicates, common friends, vowels, attendance, inventory
+│   └── 6.3-RecapTuples.ipynb          # Tuple recap: creation, indexing, slicing, count/index, immutability, list/tuple conversion
+│
+├── requirement.txt                    # 📦 Python dependencies (ipykernel)
+├── README.md                          # ℹ️ This file
+└── .gitignore                         # 🙈 Git ignore rules (venv/, __pycache__, .ipynb_checkpoints, .vscode/)
 ```
+
+---
 
 ## 🚀 Getting Started
 
 ### Prerequisites
-- Python 3.x
-- Jupyter Notebook / VS Code with Python extension
+- **Python 3.x** (the notebooks use Python 3.14)
+- **Jupyter Notebook** or **VS Code** with the [Python extension](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 
 ### Installation
 
-1. Clone the repository:
+1. **Clone the repository:**
    ```bash
    git clone https://github.com/Cheeras/PythonBasics.git
    cd PythonBasics
    ```
 
-2. (Optional) Create and activate a virtual environment:
+2. **(Optional) Create and activate a virtual environment:**
    ```bash
    python -m venv venv
    # On Windows:
    .\venv\Scripts\activate
+   # On macOS/Linux:
+   source venv/bin/activate
    ```
 
-3. Install dependencies:
+3. **Install dependencies:**
    ```bash
    pip install -r requirement.txt
    ```
 
+4. **Launch the notebooks:**
+   ```bash
+   jupyter notebook
+   ```
+   Or open the project folder in VS Code and open any `.ipynb` file.
+
+---
+
 ## 📓 Topics Covered
 
-### 1.0 — Syntax & Semantics
-- Python's syntax rules, case sensitivity, indentation, and code structure
-- Single-line and multi-line comments
-- Common syntax errors and how to avoid them
+### 01 — Basics
 
-### 1.1 — Variables
-- Declaring and assigning variables
-- Naming conventions and valid/invalid names
-- Variable types and type checking (`type()`)
-- Type conversion (`int()`, `str()`, `float()`)
-- Dynamic typing in Python
-- Taking user input with `input()`
-- Simple calculator example
+#### 1.0 — Syntax & Semantics
+- Python's syntax rules, case sensitivity, and code structure
+- Indentation-based block scoping (no curly braces)
+- Single-line (`#`) and multi-line (`""" """`) comments
+- Understanding semantics — what the code actually does
+- Common syntax errors (missing colons, incorrect indentation) and how to fix them
 
-### 1.2 — Data Types
-- **Integers** (`int`) — Whole numbers (e.g., `age = 35`)
-- **Floating-point numbers** (`float`) — Decimal numbers (e.g., `height = 5.10`)
-- **Strings** (`str`) — Text data (e.g., `name = "Shankar"`)
-- **Booleans** (`bool`) — `True` / `False` values
-- **Advanced Data Types** — Lists, Tuples, Sets, Dictionaries
-- Type conversion between data types
-- **Common Errors** — TypeError when mixing types (e.g., `"Hello" + 5`) and how to fix with `str()`
+#### 1.1 — Variables
+- **Declaration & assignment** — `name = "Shankar"`, `age = 35`
+- **Naming conventions** — snake_case, valid vs invalid names (no keywords, no leading digits)
+- **Type checking** — `type()` function
+- **Type conversion** — `int()`, `str()`, `float()`
+- **Dynamic typing** — variables can change type at runtime
+- **User input** — `input()` function (always returns a string)
+- **Practical example** — Simple calculator taking user input
 
-### 1.3 — Operators
-- **Arithmetic Operators** — Addition (`+`), Subtraction (`-`), Multiplication (`*`), Division (`/`), Floor Division (`//`), Modulus (`%`), Exponentiation (`**`)
-- **Comparison Operators** — Equal to (`==`), Not Equal to (`!=`), Greater than (`>`), Less than (`<`), Greater than or equal to (`>=`), Less than or equal to (`<=`)
-- **Logical Operators** — `and`, `or`, `not`
-- **Practical Examples** — Simple calculator program using user input
+#### 1.2 — Data Types
+| Type | Example | Description |
+|------|---------|-------------|
+| `int` | `age = 35` | Whole numbers |
+| `float` | `height = 5.10` | Decimal numbers |
+| `str` | `name = "Shankar"` | Text data |
+| `bool` | `is_student = True` | `True` / `False` values |
+| `list` | `fruits = ["apple", "banana"]` | Ordered, mutable collection |
+| `tuple` | `point = (10, 20)` | Ordered, immutable collection |
+| `set` | `unique = {1, 2, 3}` | Unordered, no duplicates |
+| `dict` | `student = {"name": "Shankar"}` | Key-value pairs |
 
-## 02-Control Flow
+- **Type conversion** between data types
+- **Common errors** — `TypeError` when mixing incompatible types (e.g., `"Hello" + 5`) and how to fix with `str()`
 
-### Conditional Statements (if, elif, else)
-- `if` statement — Executing code based on a condition
-- `else` statement — Handling the false case
-- `elif` statement — Multiple condition checks
-- Nested conditional statements
-- Practical examples and common errors
+#### 1.3 — Operators
+- **Arithmetic:** `+`, `-`, `*`, `/`, `//` (floor division), `%` (modulus), `**` (exponentiation)
+- **Comparison:** `==`, `!=`, `>`, `<`, `>=`, `<=`
+- **Logical:** `and`, `or`, `not`
+- **Practical example** — Building a simple calculator with user input and conditional logic
 
-### Loops
-- **`for` loop** — Iterating over a range, string, and list
-- **`while` loop** — Condition-based looping
-- **Loop control statements** — `break`, `continue`, `pass`
-- **Nested loops**
-- **Practical Examples and Common Errors**
-- **Assignments** — Practice exercises covering both conditional statements and loops (even/odd check, ATM withdrawal simulation, login system, sum-based for loop exercises)
+---
 
-## 03-Data Structures
+### 02 — Control Flow
 
-### 3.1 — Lists
-- **Creating Lists** — Empty lists, lists with elements, and mixed-type lists
-- **Accessing Elements** — Positive indexing (`fruits[0]`) and negative indexing (`fruits[-1]`)
-- **Slicing Lists** — Extracting sublists with `fruits[1:]`, `fruits[1:3]`
-- **Modifying Lists** — `append()`, `insert()`, `remove()`, `pop()`
-- **List Methods** — `index()`, `count()`, `sort()`
-- **Case Sensitivity in Sorting** — Understanding ASCII/Unicode ordering and case-insensitive sorting with `key=str.lower`
-- **List Comprehension** — Concise syntax for creating lists with `[expr for item in iterable]`, including conditional filtering and function calls
+#### Conditional Statements (`if`, `elif`, `else`)
+- `if` statement — execute code when a condition is `True`
+- `else` — fallback when the `if` condition is `False`
+- `elif` — chain multiple conditions
+- **Nested conditionals** — conditions inside conditions
+- **Practical examples:** voting eligibility checker, student grading system
+- **Common errors:** missing colons, incorrect indentation, using `=` instead of `==`
 
-### 3.1.1 — Real-World List Examples
-- **To-Do List Manager** — Creating, adding, removing tasks, and checking membership with `in`
-- **Student Grades** — Storing grades, calculating average with `sum()/len()`, finding min/max
-- **Inventory Management** — Tracking stock items, adding/removing items, stock availability checks
-- **User Feedback Analysis** — Collecting feedback, counting positive responses with a generator expression and `sum()`
+#### Loops (`for`, `while`)
+- **`for` loop** — iterating over `range()`, strings, and lists
+- **`while` loop** — condition-based looping with a counter or sentinel value
+- **Loop control statements:**
+  - `break` — exit the entire loop immediately
+  - `continue` — skip the rest of the current iteration, move to the next
+  - `pass` — do nothing (placeholder)
+- **Nested loops** — loops inside loops (e.g., multiplication table)
+- **Practice assignments:**
+  - Even/odd number checker
+  - Factorial calculation using `for` loop
+  - Multiplication table using nested loops
+  - ATM withdrawal simulation
+  - Login system with retry logic
 
-### 3.2 — Tuples
-- **Creating Tuples** — Using parentheses `()`, the `tuple()` constructor, and packing without parentheses
-- **Accessing Elements** — Positive and negative indexing, slicing (`[start:stop:step]`)
-- **Tuple Operations** — Concatenation (`+`) and repetition (`*`)
-- **Immutable Nature** — Tuples cannot be modified after creation (demonstrated with a `TypeError`)
-- **Tuple Methods** — `count()` and `index()`
-- **Packing and Unpacking** — Packing values into a tuple, unpacking into variables, and using `*` for extended unpacking
-- **Nested Tuples** — Creating and accessing tuples inside tuples, iterating over nested tuples
+---
 
-### 3.3 — Sets
-- **Creating Sets** — Using curly braces `{}` and the `set()` constructor
-- **Set Characteristics** — Unordered, mutable, no duplicate elements
-- **Adding & Removing Elements** — `add()`, `remove()`, `discard()`, `pop()`, `clear()`
-- **Membership Testing** — Using `in` operator for fast lookups
-- **Mathematical Set Operations** — `union()`, `intersection()`, `difference()`, `symmetric_difference()`
-- **Set Methods** — `issubset()`, `issuperset()`, `intersection_update()`
-- **Practical Examples** — Removing duplicates from a list, counting unique words in text
+### 03 — Data Structures
 
-### 3.4 — Dictionaries
-- **Creating Dictionaries** — Using curly braces `{}` and the `dict()` constructor
-- **Accessing Elements** — Using square brackets `student['name']` and the `get()` method with default values
-- **Modifying Dictionaries** — Adding, updating, and deleting key-value pairs (`del`)
-- **Dictionary Methods** — `keys()`, `values()`, `items()`, `copy()`
-- **Shallow vs Deep Copy** — Understanding reference vs independent copies with `=` and `.copy()`
-- **Iterating Over Dictionaries** — Looping through keys, values, and key-value pairs with `.items()`
-- **Nested Dictionaries** — Creating and accessing dictionaries inside dictionaries
-- **Dictionary Comprehension** — Concise syntax `{x: x**2 for x in range(5)}` with conditional filtering
-- **Practical Examples** — Frequency counting with dictionaries, merging two dictionaries using `**` unpacking
+#### 3.1 — Lists
+- **Creating lists** — empty `[]`, with elements, mixed types
+- **Indexing** — positive (`fruits[0]`) and negative (`fruits[-1]`)
+- **Slicing** — `fruits[1:3]`, `fruits[:3]`, `fruits[::2]`
+- **Modifying** — `append()`, `insert()`, `remove()`, `pop()`
+- **List methods** — `index()`, `count()`, `sort()`
+- **Sorting nuances** — ASCII/Unicode ordering; case-insensitive sort with `key=str.lower`
+- **List comprehension** — `[expr for item in iterable]` with optional `if` filtering
 
-### 4.1 — Functions
-- **Defining Functions** — Using the `def` keyword, function naming, and docstrings
-- **Function Parameters** — Positional arguments, keyword arguments, default parameters, `*args` and `**kwargs`
-- **Return Values** — Returning single and multiple values, `return` vs `print()`
-- **Scope** — Local vs global variables, the `global` keyword
-- **Lambda Functions** — Anonymous functions with `lambda`
-- **Practical Examples** — Calculator functions, validation helpers, reusable logic
+#### 3.1.1 — Real-World List Examples
+- **To-Do List Manager** — add/remove tasks, membership check with `in`
+- **Student Grades** — store scores, calculate average (`sum()/len()`), find min/max
+- **Inventory Management** — track stock, availability checks
+- **User Feedback Analysis** — collect ratings, count positive responses with generator expression + `sum()`
 
-## 04-Recap-Assignments
+#### 3.2 — Tuples
+- **Creating tuples** — `()`, `tuple()` constructor, packing without parentheses
+- **Accessing** — positive & negative indexing, slicing `[start:stop:step]`
+- **Operations** — concatenation (`+`), repetition (`*`)
+- **Immutability** — tuples cannot be modified after creation (demonstrated `TypeError`)
+- **Methods** — `count()` and `index()`
+- **Packing & unpacking** — extended unpacking with `*`
+- **Nested tuples** — creating and iterating over tuples inside tuples
 
-### 4.1 — Recap Assignment
-- **Lists vs Tuples** — Comparing list and tuple behavior
-- **Unique Elements with Sets** — Removing duplicates
-- **Dicts vs Lists** — Choosing the right data structure
-- **List Comprehension** — Concise list creation
-- **Set Operations** — Union, intersection, and difference
+#### 3.3 — Sets
+- **Creating sets** — `{}` (caution: `{}` creates an empty dict) vs `set()`
+- **Characteristics** — unordered, mutable, no duplicates
+- **Adding & removing** — `add()`, `remove()`, `discard()`, `pop()`, `clear()`
+- **Membership testing** — fast lookups with `in`
+- **Mathematical operations** — `union()`, `intersection()`, `difference()`, `symmetric_difference()`
+- **Set methods** — `issubset()`, `issuperset()`
+- **Practical examples** — removing duplicates from a list, counting unique words
 
-### 5.1 — Recap List
-- **List Recap** — Review of list creation, indexing, slicing, negative indexing, and `len()` function
-- **Practical Examples** — Revisiting core list operations with hands-on exercises
+#### 3.4 — Dictionaries
+- **Creating dicts** — `{}` with key-value pairs, `dict()` constructor
+- **Accessing** — square brackets (`student['name']`) vs `get()` (with default fallback)
+- **Modifying** — add/update keys, delete with `del`
+- **Methods** — `keys()`, `values()`, `items()`, `copy()`
+- **Shallow vs deep copy** — reference behavior with `=` vs independent copy with `.copy()`
+- **Iterating** — looping through keys, values, and items with `.items()`
+- **Nested dicts** — accessing multi-level structures
+- **Dict comprehension** — `{x: x**2 for x in range(5)}` with conditional filtering
+- **Practical examples** — frequency counting, merging dicts with `**` unpacking
 
-### 6.1 — Recap Set
-- **Creating Sets** — Using curly braces `{}` vs `set()` constructor (empty set caveat)
-- **Set Characteristics** — Unordered, mutable, no duplicates
-- **Adding & Removing Elements** — `add()`, `update()`, `pop()`
-- **Mathematical Set Operations** — Union (`|`), Intersection (`&`), Difference (`-`), Symmetric Difference (`^`)
-- **Converting List to Set** — Removing duplicates with `set()`
-- **Set Comprehension** — Concise syntax `{word[0] for word in words}`
+#### 4.1 — Functions
+- **Defining functions** — `def` keyword, function naming, docstrings
+- **Parameters:**
+  - **Positional arguments** — matched by order
+  - **Keyword arguments** — matched by name, order-independent
+  - **Default parameters** — fallback values when argument is omitted
+  - **`*args`** — variable-length positional arguments (collected as a tuple)
+  - **`**kwargs`** — variable-length keyword arguments (collected as a dict)
+  - **Combining `*args` and `**kwargs`** — must be in order: positional, `*args`, keyword, `**kwargs`
+- **Return values** — single value, multiple values (as a tuple with unpacking), implicit `None`
+- **Scope** — local vs global variables, the `global` keyword
+- **Lambda functions** — anonymous one-liner functions with `lambda`
+- **Quick reference:**
 
-### 6.2 — Recap Set Assignment
-Beginner-level practice questions (questions only, no solutions):
-- **Remove Duplicates** — Using a set to deduplicate a list
-- **Common Friends** — Intersection, difference & union of two friend sets
-- **Vowel Finder** — Set comprehension from a sentence plus membership testing
-- **Student Attendance** — Disjoint check, adding/removing names, counting elements
-- **Product Inventory Check** — Difference, intersection & membership test on shop vs. wanted items
+| Concept | Syntax | Description |
+|---------|--------|-------------|
+| Basic function | `def func():` | No parameters, no return |
+| With parameters | `def func(a, b):` | Accepts two arguments |
+| Default parameter | `def func(a=10):` | Defaults to 10 if omitted |
+| `*args` | `def func(*args):` | Any number of positional args → tuple |
+| `**kwargs` | `def func(**kwargs):` | Any number of keyword args → dict |
+| Return value | `return value` | Sends value back to caller |
+| Multiple returns | `return a, b` | Returns a tuple `(a, b)` |
 
-### 6.3 — Recap Tuples
-- **Creating Tuples** — Using parentheses `()`, `tuple()` constructor, and packing without parentheses
-- **Accessing Elements** — Positive and negative indexing
-- **Slicing Tuples** — Using `[start:stop:step]` syntax
-- **Tuple Methods** — `count()` and `index()`
-- **Immutability** — Confirming that tuples cannot be modified after creation (TypeError demonstration)
-- **Type Conversion** — Converting between lists and tuples using `list()` and `tuple()`
+---
 
-## 00-Notes
+### 04 — Recap & Practice Assignments
 
-### Slicing Notes (`SlicingNotes.md`)
-A comprehensive Markdown reference covering all aspects of Python slicing:
-- **Basic Syntax** — `[start:stop]` and **Extended Syntax** — `[start:stop:step]`
-- **`:` vs `::`** — What each controls and when to use them
-- **Negative Indexing & Negative Step** — Counting from the end and reversing sequences
-- **Slicing Different Types** — Lists, tuples, and strings
-- **Common Patterns** — Reversing, every-nth element, palindrome check, shallow copy
-- **Edge Cases** — Empty slices, out-of-range indices, step of zero, slice assignment
-- **Practice Exercises** — 10 hands-on questions with answers
+#### 4.1 — Data Structures Recap Assignment
+- **Lists vs Tuples** — comparing mutability, performance, and use cases
+- **Unique Elements with Sets** — removing duplicates from a list using `set()`
+- **Dicts vs Lists** — when to use each data structure
+- **List Comprehension** — concise list creation with filtering
+- **Set Operations** — union, intersection, and difference
+
+#### 5.1 — Recap List
+- Review of list creation, positive/negative indexing, slicing, and `len()`
+- Hands-on exercises reinforcing core list operations
+
+#### 6.1 — Recap Set
+- Creating sets (`{}` vs `set()` — empty set caveat)
+- Methods: `add()`, `update()`, `pop()`
+- Set operations: `|` (union), `&` (intersection), `-` (difference), `^` (symmetric difference)
+- Converting lists to sets to remove duplicates
+- Set comprehension: `{word[0] for word in words}`
+
+#### 6.2 — Recap Set Assignment (Questions Only)
+| Exercise | Description |
+|----------|-------------|
+| **Remove Duplicates** | Use a set to deduplicate a list |
+| **Common Friends** | Intersection, difference & union of two friend sets |
+| **Vowel Finder** | Set comprehension from a sentence + membership testing |
+| **Student Attendance** | Disjoint check, add/remove names, count elements |
+| **Product Inventory Check** | Difference, intersection & membership test on shop vs wanted items |
+
+#### 6.3 — Recap Tuples
+- Creating tuples: `()`, `tuple()` constructor, packing without parentheses
+- Accessing elements: positive & negative indexing
+- Slicing: `[start:stop:step]`
+- Methods: `count()` and `index()`
+- Immutability confirmation (TypeError on modification attempt)
+- Type conversion: `list()` ↔ `tuple()`
+
+---
+
+### 00 — Reference Notes
+
+#### Slicing Notes ([`SlicingNotes.md`](00-Notes/SlicingNotes.md))
+A comprehensive Markdown reference covering every aspect of Python slicing:
+- **Basic Syntax** — `[start:stop]` (inclusive start, exclusive stop)
+- **Extended Syntax** — `[start:stop:step]`
+- **`:` vs `::`** — what each controls and when to use them
+- **Negative Indexing** — counting from the end with `-1`, `-2`, etc.
+- **Negative Step** — reversing sequences with `[::-1]`
+- **Omitting values** — defaults for start, stop, and step
+- **Slicing different types** — lists, tuples, and strings
+- **Common patterns** — reversing, every-nth element, palindrome check, shallow copy
+- **Edge cases** — empty slices, out-of-range indices, step of zero (`ValueError`), slice assignment
+- **Practice exercises** — 10 hands-on questions with answers
+
+#### Functions Notes ([`functionsNotes.md`](00-Notes/functionsNotes.md))
+A detailed companion to the functions notebook:
+- **Introduction to Functions** — why functions matter (reusability, organization, readability)
+- **Defining Functions** — `def` keyword, docstrings, syntax
+- **Calling Functions** — invocation with parentheses
+- **Function Parameters** — positional vs keyword arguments
+- **Default Parameters** — fallback values with examples
+- **Variable-Length Arguments** — `*args` (tuple of positional args), `**kwargs` (dict of keyword args), combining both
+- **Return Statement** — single value, multiple values (tuple unpacking), implicit `None`
+- **Quick Reference Table** — syntax summary for each concept
+- **Common Mistakes** — forgetting parentheses, mutable defaults, argument ordering errors
+
+---
 
 ## 🛠️ Tools Used
 
-- **VS Code** with Python extension and Jupyter Notebook support
-- **Jupyter Notebook** (.ipynb) for interactive learning
+| Tool | Purpose |
+|------|---------|
+| **VS Code** | Primary code editor with Python extension |
+| **Jupyter Notebook** (`.ipynb`) | Interactive learning environment with executable code cells |
+| **Python 3.14** | Runtime (ipykernel kernel for notebooks) |
+| **Git** | Version control |
+
+## 📦 Dependencies
+
+The project has a single dependency (see [`requirement.txt`](requirement.txt)):
+
+- `ipykernel` — Jupyter kernel for Python, required to run `.ipynb` notebooks
+
+## 🙈 .gitignore
+
+The following are excluded from version control:
+
+- `venv/`, `myvenv/` — virtual environments
+- `__pycache__/`, `*.pyc`, `*.pyo`, `*.pyd` — Python bytecode cache
+- `.ipynb_checkpoints/` — Jupyter auto-save checkpoints
+- `.vscode/` — local VS Code settings
+- `.DS_Store`, `Thumbs.db` — OS-specific files
+
+---
+
+## 🤝 Contributing
+
+This project is for educational purposes. Feel free to fork, open issues, or submit pull requests with improvements, corrections, or additional learning materials.
 
 ## 📝 License
 
-This project is for educational purposes.
+This project is for educational purposes. Use it freely to learn and teach Python.
