@@ -31,6 +31,8 @@ PythonBasics/
 │   ├── 3.4-Dictionaries.ipynb         # Dictionaries — CRUD, keys/values/items, iteration, nested dicts, dict comprehension, merging
 │   ├── 4.1-functions.ipynb            # Functions — def, parameters (positional/keyword/default/*args/**kwargs), return values, scope
 │   ├── 4.2-examplesfunctions.ipynb   # Function examples — temp conversion, password strength, shopping cart, palindrome, factorial, word frequency, email validation
+│   ├── 4.3-Lambda.ipynb              # Lambda functions — anonymous functions, syntax, converting normal functions to lambda, use with map()
+│   ├── 4.4-Mapsfunction.ipynb        # map() function — applying functions to iterables, list comprehension, named function, lambda, multiple iterables, built-in functions
 │   └── sample.txt                    # Sample text file for word frequency counter example
 │
 ├── 04-Recap-Assignments/              # 📝 Recap & practice exercises
@@ -226,6 +228,37 @@ Practical real-world examples demonstrating functions in action:
 | **Factorial (Recursion)** | Calculate `n!` using a recursive function — base case `n==0` returns `1` |
 | **Word Frequency Counter** | Read a file, split into words, clean punctuation, and count occurrences with a dictionary |
 | **Email Validator** | Validate email format using `re.match()` with a regex pattern (`username@domain.tld`)
+
+### 4.3 — Lambda Functions
+
+**Lambda functions** are small anonymous functions defined using the `lambda` keyword. They can have any number of arguments but only one expression.
+
+```python
+# Syntax: lambda arguments: expression
+add = lambda a, b: a + b
+print(add(20, 30))  # 50
+```
+
+**Key topics covered:**
+- **Syntax** — `lambda arguments: expression`
+- **Converting normal functions to lambda** — `def even(num): return num%2==0` → `lambda num: num%2==0`
+- **Using lambda with `map()`** — `list(map(lambda x: x**2, numbers))`
+
+### 4.4 — The `map()` Function
+
+The `map()` function applies a given function to all items in an iterable and returns a map object (iterator). It takes two arguments: a function and an iterable.
+
+**Ways to square each element (no lambda):**
+- **List comprehension** — `[n**2 for n in numbers]`
+- **Named function + `map()`** — `list(map(square, numbers))`
+- **`for` loop with `append()`** — iterate, square, and append to a new list
+- **`for` loop with inline modification** — modify elements in place by index
+
+**Other `map()` examples covered:**
+- **Lambda with `map()`** — `list(map(lambda x: x**2, numbers))`
+- **Multiple iterables** — `list(map(lambda x, y: x + y, numbers1, numbers2))`
+- **Built-in functions** — `list(map(int, str_numbers))`, `list(map(str.upper, fruits))`
+- **Named function with dicts** — extracting a key from a list of dictionaries
 
 | Concept | Syntax | Description |
 |---------|--------|-------------|
