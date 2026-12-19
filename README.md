@@ -6,6 +6,8 @@ A collection of Python basics notebooks and scripts for learning Python programm
 
 ```
 PythonBasics/
+├── 00-Notes/               # Reference notes
+│   └── SlicingNotes.md     # Detailed reference notes on Python slicing — [start:stop:step], negative indexing, patterns & edge cases
 ├── 01-Basics/              # Basic Python concepts
 │   ├── 1.0.basic.ipynb     # Syntax & semantics
 │   ├── 1.1-Variables.ipynb # Variables, naming, type checking & conversion
@@ -21,12 +23,13 @@ PythonBasics/
 │   ├── 3.2-Tuples.ipynb    # Tuples — creation, access, operations, immutability, methods, packing/unpacking & nested tuples
 │   ├── 3.3-Sets.ipynb      # Sets — creation, operations, methods & practical examples
 │   ├── 3.4-Dictionaries.ipynb  # Dictionaries — creation, access, modification, methods, iteration, nested dicts & comprehensions
+│   └── 4.1-functions.ipynb # Functions in Python — definition, parameters, return values & scope
+├── 04-Recap-Assignments/   # Recap & practice assignments
 │   ├── 4.1.Assignment.ipynb    # Assignment covering lists vs tuples, unique elements with sets, dicts vs lists, list comprehension & set operations
 │   ├── 5.1-RecapList.ipynb     # Recap of list operations — indexing, slicing, negative indexing & len()
 │   ├── 6.1-RecapSet.ipynb      # Recap of set operations — creation, methods, membership testing & set operations
 │   ├── 6.2-RecapSet-Assignment.ipynb  # Beginner-level set practice questions — duplicates, common items, vowels, attendance & inventory
-│   ├── 6.3-RecapTuples.ipynb     # Recap of tuple operations — creation, indexing, slicing, methods, immutability & type conversion
-│   └── SlicingNotes.md           # Detailed reference notes on Python slicing — [start:stop:step], negative indexing, patterns & edge cases
+│   └── 6.3-RecapTuples.ipynb     # Recap of tuple operations — creation, indexing, slicing, methods, immutability & type conversion
 ├── requirement.txt          # Python dependencies
 ├── README.md               # This file
 └── .gitignore              # Git ignore rules
@@ -152,6 +155,23 @@ PythonBasics/
 - **Dictionary Comprehension** — Concise syntax `{x: x**2 for x in range(5)}` with conditional filtering
 - **Practical Examples** — Frequency counting with dictionaries, merging two dictionaries using `**` unpacking
 
+### 4.1 — Functions
+- **Defining Functions** — Using the `def` keyword, function naming, and docstrings
+- **Function Parameters** — Positional arguments, keyword arguments, default parameters, `*args` and `**kwargs`
+- **Return Values** — Returning single and multiple values, `return` vs `print()`
+- **Scope** — Local vs global variables, the `global` keyword
+- **Lambda Functions** — Anonymous functions with `lambda`
+- **Practical Examples** — Calculator functions, validation helpers, reusable logic
+
+## 04-Recap-Assignments
+
+### 4.1 — Recap Assignment
+- **Lists vs Tuples** — Comparing list and tuple behavior
+- **Unique Elements with Sets** — Removing duplicates
+- **Dicts vs Lists** — Choosing the right data structure
+- **List Comprehension** — Concise list creation
+- **Set Operations** — Union, intersection, and difference
+
 ### 5.1 — Recap List
 - **List Recap** — Review of list creation, indexing, slicing, negative indexing, and `len()` function
 - **Practical Examples** — Revisiting core list operations with hands-on exercises
@@ -179,6 +199,8 @@ Beginner-level practice questions (questions only, no solutions):
 - **Tuple Methods** — `count()` and `index()`
 - **Immutability** — Confirming that tuples cannot be modified after creation (TypeError demonstration)
 - **Type Conversion** — Converting between lists and tuples using `list()` and `tuple()`
+
+## 00-Notes
 
 ### Slicing Notes (`SlicingNotes.md`)
 A comprehensive Markdown reference covering all aspects of Python slicing:
