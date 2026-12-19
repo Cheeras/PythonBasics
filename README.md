@@ -29,7 +29,9 @@ PythonBasics/
 │   ├── 3.2-Tuples.ipynb               # Tuples — creation, indexing, slicing, immutability, methods, packing/unpacking, nested tuples
 │   ├── 3.3-Sets.ipynb                 # Sets — creation, add/remove, membership testing, union/intersection/difference, practical examples
 │   ├── 3.4-Dictionaries.ipynb         # Dictionaries — CRUD, keys/values/items, iteration, nested dicts, dict comprehension, merging
-│   └── 4.1-functions.ipynb            # Functions — def, parameters (positional/keyword/default/*args/**kwargs), return values, scope
+│   ├── 4.1-functions.ipynb            # Functions — def, parameters (positional/keyword/default/*args/**kwargs), return values, scope
+│   ├── 4.2-examplesfunctions.ipynb   # Function examples — temp conversion, password strength, shopping cart, palindrome, factorial, word frequency, email validation
+│   └── sample.txt                    # Sample text file for word frequency counter example
 │
 ├── 04-Recap-Assignments/              # 📝 Recap & practice exercises
 │   ├── 4.1.Assignment.ipynb           # Data structures recap: lists vs tuples, set uniqueness, dicts vs lists, list comprehension, set ops
@@ -210,6 +212,20 @@ PythonBasics/
 - **Scope** — local vs global variables, the `global` keyword
 - **Lambda functions** — anonymous one-liner functions with `lambda`
 - **Quick reference:**
+
+### 4.2 — Function Examples
+
+Practical real-world examples demonstrating functions in action:
+
+| Example | Description |
+|---------|-------------|
+| **Temperature Conversion** | Convert between Celsius and Fahrenheit (`'C'` or `'F'` unit flag) |
+| **Password Strength Checker** | Validate password length (≥8), digits, lowercase, uppercase, and special characters |
+| **Shopping Cart Total** | Calculate total cost by iterating over cart items (price × quantity) |
+| **Palindrome Checker** | Check if a string reads the same forward and backward (case-insensitive, ignores spaces) |
+| **Factorial (Recursion)** | Calculate `n!` using a recursive function — base case `n==0` returns `1` |
+| **Word Frequency Counter** | Read a file, split into words, clean punctuation, and count occurrences with a dictionary |
+| **Email Validator** | Validate email format using `re.match()` with a regex pattern (`username@domain.tld`)
 
 | Concept | Syntax | Description |
 |---------|--------|-------------|
