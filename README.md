@@ -33,14 +33,16 @@ PythonBasics/
 │   ├── 4.2-examplesfunctions.ipynb   # Function examples — temp conversion, password strength, shopping cart, palindrome, factorial, word frequency, email validation
 │   ├── 4.3-Lambda.ipynb              # Lambda functions — anonymous functions, syntax, converting normal functions to lambda, use with map()
 │   ├── 4.4-Mapsfunction.ipynb        # map() function — applying functions to iterables, list comprehension, named function, lambda, multiple iterables, built-in functions
+│   ├── 4.5-filterfunctions.ipynb     # filter() function — filtering iterables with named functions & lambda, single & multiple conditions, filtering dicts
 │   └── sample.txt                    # Sample text file for word frequency counter example
 │
 ├── 04-Recap-Assignments/              # 📝 Recap & practice exercises
-│   ├── 4.1.Assignment.ipynb           # Data structures recap: lists vs tuples, set uniqueness, dicts vs lists, list comprehension, set ops
-│   ├── 5.1-RecapList.ipynb            # List recap: creation, indexing (positive & negative), slicing, len()
-│   ├── 6.1-RecapSet.ipynb             # Set recap: creation ({} vs set()), methods, set comprehension, converting lists to sets
-│   ├── 6.2-RecapSet-Assignment.ipynb  # Set practice (questions only): duplicates, common friends, vowels, attendance, inventory
-│   └── 6.3-RecapTuples.ipynb          # Tuple recap: creation, indexing, slicing, count/index, immutability, list/tuple conversion
+│   ├── 1.Assignment.ipynb            # Data structures recap: lists vs tuples, set uniqueness, dicts vs lists, list comprehension, set ops
+│   ├── 2-RecapList.ipynb             # List recap: creation, indexing (positive & negative), slicing, len()
+│   ├── 3-RecapSet.ipynb              # Set recap: creation ({} vs set()), methods, set comprehension, converting lists to sets
+│   ├── 4-RecapSet-Assignment.ipynb   # Set practice (questions only): duplicates, common friends, vowels, attendance, inventory
+│   ├── 5-RecapTuples.ipynb           # Tuple recap: creation, indexing, slicing, count/index, immutability, list/tuple conversion
+│   └── 6-Assignment-funtions.ipynb   # Functions assignment: filter with lambda, default parameters, map with lambda, *args, recursion, positional vs keyword args
 │
 ├── requirement.txt                    # 📦 Python dependencies (ipykernel)
 ├── README.md                          # ℹ️ This file
@@ -272,27 +274,39 @@ The `map()` function applies a given function to all items in an iterable and re
 
 ---
 
+### 4.5 — The `filter()` Function
+
+The `filter()` function constructs an iterator from elements of an iterable for which a function returns `True`. It is used to filter out items from a list (or any other iterable) based on a condition.
+
+**Examples covered:**
+- **Named function with `filter()`** — `list(filter(even, lst))` — filter even numbers from a list
+- **Lambda with `filter()`** — `list(filter(lambda x: x > 5, numbers))` — filter numbers greater than 5
+- **Multiple conditions** — `list(filter(lambda x: x > 5 and x % 2 == 0, numbers))` — numbers > 5 AND even
+- **Filtering dictionaries** — `filter(age_greater_than_25, people)` — filter people older than 25 from a list of dicts
+
+---
+
 ### 04 — Recap & Practice Assignments
 
-#### 4.1 — Data Structures Recap Assignment
+#### 1 — Data Structures Recap Assignment
 - **Lists vs Tuples** — comparing mutability, performance, and use cases
 - **Unique Elements with Sets** — removing duplicates from a list using `set()`
 - **Dicts vs Lists** — when to use each data structure
 - **List Comprehension** — concise list creation with filtering
 - **Set Operations** — union, intersection, and difference
 
-#### 5.1 — Recap List
+#### 2 — Recap List
 - Review of list creation, positive/negative indexing, slicing, and `len()`
 - Hands-on exercises reinforcing core list operations
 
-#### 6.1 — Recap Set
+#### 3 — Recap Set
 - Creating sets (`{}` vs `set()` — empty set caveat)
 - Methods: `add()`, `update()`, `pop()`
 - Set operations: `|` (union), `&` (intersection), `-` (difference), `^` (symmetric difference)
 - Converting lists to sets to remove duplicates
 - Set comprehension: `{word[0] for word in words}`
 
-#### 6.2 — Recap Set Assignment (Questions Only)
+#### 4 — Recap Set Assignment (Questions Only)
 | Exercise | Description |
 |----------|-------------|
 | **Remove Duplicates** | Use a set to deduplicate a list |
@@ -301,13 +315,22 @@ The `map()` function applies a given function to all items in an iterable and re
 | **Student Attendance** | Disjoint check, add/remove names, count elements |
 | **Product Inventory Check** | Difference, intersection & membership test on shop vs wanted items |
 
-#### 6.3 — Recap Tuples
+#### 5 — Recap Tuples
 - Creating tuples: `()`, `tuple()` constructor, packing without parentheses
 - Accessing elements: positive & negative indexing
 - Slicing: `[start:stop:step]`
 - Methods: `count()` and `index()`
 - Immutability confirmation (TypeError on modification attempt)
 - Type conversion: `list()` ↔ `tuple()`
+
+#### 6 — Functions Assignment
+Practice questions covering:
+- **filter() with lambda** — filter even numbers from a list using `filter` and a lambda
+- **Default parameters** — `greet()` function with a default greeting message ("Hello")
+- **map() with lambda** — product of corresponding elements in two lists using `map` and a lambda
+- **Positional vs keyword arguments** — explanation with clear examples
+- **Recursive factorial** — recursive function to calculate factorial of a non-negative integer
+- **`*args`** — function that takes variable-length positional arguments and returns their sum
 
 ---
 
