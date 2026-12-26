@@ -44,6 +44,14 @@ PythonBasics/
 │   ├── 5-RecapTuples.ipynb           # Tuple recap: creation, indexing, slicing, count/index, immutability, list/tuple conversion
 │   └── 6-Assignment-funtions.ipynb   # Functions assignment: filter with lambda, default parameters, map with lambda, *args, recursion, positional vs keyword args
 │
+├── 05-Basics-of-Problem-Solving/     # 🧠 Problem-solving fundamentals
+│   ├── BasicsofProblemSolving.ipynb  # Problem-solving steps: analyze, break down, pseudocode, dry-run, edge cases
+│   ├── PrcessToSolveAProblem.ipynb   # Process to solve a problem: input/output/constraints, subproblems, examples
+│   ├── Pseudocode.py                 # Pseudocode example: adding two numbers
+│   ├── FlowChartComponents.jpg       # Flowchart component reference diagram
+│   ├── FlowchartAddTwonumbres.png    # Flowchart: adding two numbers
+│   └── FindtheMaximum of the2 numbers.png  # Flowchart: maximum of two numbers
+│
 ├── requirement.txt                    # 📦 Python dependencies (ipykernel)
 ├── README.md                          # ℹ️ This file
 └── .gitignore                         # 🙈 Git ignore rules (venv/, __pycache__, .ipynb_checkpoints, .vscode/)
@@ -283,6 +291,38 @@ The `filter()` function constructs an iterator from elements of an iterable for 
 - **Lambda with `filter()`** — `list(filter(lambda x: x > 5, numbers))` — filter numbers greater than 5
 - **Multiple conditions** — `list(filter(lambda x: x > 5 and x % 2 == 0, numbers))` — numbers > 5 AND even
 - **Filtering dictionaries** — `filter(age_greater_than_25, people)` — filter people older than 25 from a list of dicts
+
+---
+
+### 05 — Basics of Problem Solving
+
+#### Process to Solve a Problem
+- **Analyze the problem** — identify inputs, outputs, and constraints
+- **Break down** — decompose the problem into smaller subproblems
+- **Enlist concepts** — recall relevant programming concepts needed
+- **Work through examples** — take 2–3 examples to clarify understanding
+- **Write pseudocode** — outline the solution on paper first
+- **Dry run** — manually trace through your examples using the pseudocode
+- **Write the solution** — translate pseudocode into actual code
+- **Check edge cases** — test boundary conditions and corner cases
+
+> **Note:** Think twice and write once — this analysis reduces errors during coding.
+
+#### Pseudocode Example
+A pseudocode example for adding two numbers (see [`Pseudocode.py`](05-Basics-of-Problem-Solving/Pseudocode.py)):
+```
+Begin
+    Input FirstNumber
+    Input SecondNumber
+    SUM = FirstNumber + SecondNumber
+    print SUM
+End
+```
+
+#### Flowcharts
+- **Flowchart Components** — reference diagram of standard flowchart symbols (start/end, process, decision, input/output, arrows)
+- **Adding Two Numbers** — flowchart illustrating the addition algorithm
+- **Maximum of Two Numbers** — flowchart for finding the larger of two numbers
 
 ---
 
