@@ -42,7 +42,9 @@ PythonBasics/
 │   ├── 3-RecapSet.ipynb              # Set recap: creation ({} vs set()), methods, set comprehension, converting lists to sets
 │   ├── 4-RecapSet-Assignment.ipynb   # Set practice (questions only): duplicates, common friends, vowels, attendance, inventory
 │   ├── 5-RecapTuples.ipynb           # Tuple recap: creation, indexing, slicing, count/index, immutability, list/tuple conversion
-│   └── 6-Assignment-funtions.ipynb   # Functions assignment: filter with lambda, default parameters, map with lambda, *args, recursion, positional vs keyword args
+│   ├── 6-Assignment-funtions.ipynb   # Functions assignment: filter with lambda, default parameters, map with lambda, *args, recursion, positional vs keyword args
+│   ├── 8-Assignements_FlowChart_Pseudocode.ipynb  # Flowchart & pseudocode assignment: symbols, leap year, problem-solving framework
+│   └── flowchart_to_calculate_average_of_three_numbers.jpg  # Flowchart: average of three numbers
 │
 ├── 05-Basics-of-Problem-Solving/     # 🧠 Problem-solving fundamentals
 │   ├── BasicsofProblemSolving.ipynb  # Problem-solving steps: analyze, break down, pseudocode, dry-run, edge cases
